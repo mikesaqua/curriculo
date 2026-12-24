@@ -5,140 +5,154 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mike Costa Couto - Técnico em Redes e Infraestrutura de TI</title>
     <meta name="description" content="Currículo de Mike Costa Couto, técnico em redes e infraestrutura de TI em Saquarema, RJ.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
+<div class="cv">
 
-    <header>
+    <header class="topo">
         <img src="perfil.jpg" alt="Foto de Mike Costa Couto" class="foto">
         <div>
             <h1>Mike Costa Couto</h1>
             <p class="cargo">Técnico em Redes e Infraestrutura de TI</p>
-            <p class="contato">
-                <a href="mailto:mikesaqua@gmail.com">mikesaqua@gmail.com</a><br>
-                <a href="tel:+5522992390840">(22) 99239-0840</a> (também WhatsApp)<br>
-                Porto da Roça, Saquarema - RJ
-            </p>
-            <p class="links">
-                <a href="https://wa.me/5522992390840" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://www.linkedin.com/in/mike-costa-couto-2b773a218/" target="_blank" rel="noopener">LinkedIn</a> ·
-                <a href="Mike Costa Couto_Curriculo.pdf" target="_blank" rel="noopener">Currículo em PDF</a>
-            </p>
+            <div class="botoes">
+                <a href="https://wa.me/5522992390840" target="_blank" rel="noopener" class="btn zap"><i class="fab fa-whatsapp"></i> Fale comigo no WhatsApp</a>
+                <a href="https://www.linkedin.com/in/mike-costa-couto-2b773a218/" target="_blank" rel="noopener" class="btn in"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                <a href="Mike Costa Couto_Curriculo.pdf" target="_blank" rel="noopener" class="btn pdf"><i class="fas fa-file-pdf"></i> PDF</a>
+            </div>
         </div>
     </header>
 
-    <section>
-        <h2>Sobre mim</h2>
-        <p>Trabalho com TI desde 2011, passando por provedor de internet, help desk, suporte N2, automação residencial e CFTV. Meu forte é rede: configuro e mantenho ambientes com Mikrotik, Unifi e Cisco, cuido de usuários no Active Directory e acompanho tudo com Zabbix e Grafana. Também administro servidores virtualizados. Sou autodidata e gosto de resolver o problema junto com o usuário.</p>
-        <p>Procuro uma vaga onde eu possa usar essa experiência em redes e infraestrutura, com foco em implantação, manutenção e segurança.</p>
-    </section>
+    <div class="corpo">
 
-    <section>
-        <h2>Experiência</h2>
+        <aside class="lado">
+            <section>
+                <h2><i class="fas fa-address-card"></i> Contato</h2>
+                <ul class="contato">
+                    <li><i class="fas fa-envelope"></i><a href="mailto:mikesaqua@gmail.com">mikesaqua@gmail.com</a></li>
+                    <li><i class="fas fa-phone"></i><a href="tel:+5522992390840">(22) 99239-0840</a></li>
+                    <li><i class="fas fa-location-dot"></i><span>Porto da Roça, Saquarema - RJ</span></li>
+                </ul>
+            </section>
 
-        <div class="job">
-            <h3>WP+ Working Plus <span>2023 - 2026</span></h3>
-            <p class="funcao">Suporte Técnico N2</p>
-            <ul>
-                <li>Diagnóstico e reparo de dispositivos</li>
-                <li>Instalação e configuração de sistemas operacionais e aplicativos</li>
-                <li>Suporte para melhorias de sistemas e infraestrutura</li>
-                <li>Gerenciamento de redes e servidores</li>
-            </ul>
-        </div>
+            <section>
+                <h2><i class="fas fa-laptop-code"></i> Técnico</h2>
+                <div class="grupo"><h3>Redes</h3>
+                    <div class="tags"><span>DHCP</span><span>DNS</span><span>TCP/IP</span><span>VLAN</span><span>LAN/WAN</span><span>Mikrotik</span><span>Unifi</span><span>UDM Pro</span><span>Cisco</span></div></div>
+                <div class="grupo"><h3>Segurança</h3>
+                    <div class="tags"><span>Firewall</span><span>Wi-Fi e cabeada</span><span>Contingência de links</span></div></div>
+                <div class="grupo"><h3>Servidores</h3>
+                    <div class="tags"><span>Active Directory</span><span>Backup</span><span>Hyper-V</span><span>Proxmox</span><span>AWS</span><span>Azure</span><span>Google Cloud</span></div></div>
+                <div class="grupo"><h3>Monitoramento</h3>
+                    <div class="tags"><span>Zabbix</span><span>Grafana</span><span>The Dude</span><span>GLPI</span></div></div>
+                <div class="grupo"><h3>Automação e CFTV</h3>
+                    <div class="tags"><span>Automação residencial</span><span>CFTV</span><span>Alarmes</span></div></div>
+            </section>
 
-        <div class="job">
-            <h3>Planeta Info, unidade Bacaxá <span>2022 - 2024</span></h3>
-            <p class="funcao">Técnico em Informática</p>
-            <p>Diagnóstico e reparo de hardware e software em computadores e notebooks.</p>
-        </div>
+            <section>
+                <h2><i class="fas fa-graduation-cap"></i> Formação</h2>
+                <ul class="lista"><li>Sistemas de Informação, Estácio (cursando)</li></ul>
+            </section>
 
-        <div class="job">
-            <h3>Allied Tecnologia S.A (Wooza) <span>2020 - 2022</span></h3>
-            <p class="funcao">Operador de Infraestrutura (Help Desk)</p>
-            <ul>
-                <li>Resolução de solicitações de TI</li>
-                <li>Administração de permissões de acesso (Active Directory)</li>
-                <li>Gerenciamento de e-mail (Office 365)</li>
-                <li>Instalação de sistemas operacionais</li>
-            </ul>
-        </div>
+            <section>
+                <h2><i class="fas fa-certificate"></i> Cursos</h2>
+                <ul class="lista">
+                    <li>Automação Residencial Control 4, Disac (SP)</li>
+                    <li>Automação Residencial Fibaro, básico e avançado, Mundo (SP)</li>
+                    <li>Montagem e Manutenção de Computadores e Redes, Tecnoponta (SP)</li>
+                    <li>Data Cabling System e Fluke Networks, Furukawa (RJ)</li>
+                    <li>Fibra Óptica Completo + Enlaces, EAD CCNA</li>
+                    <li>Inglês intermediário, CCAA</li>
+                    <li>Fechaduras Biométricas, Automatiza</li>
+                    <li>CFTV com Acesso Remoto, Automatiza</li>
+                </ul>
+            </section>
+        </aside>
 
-        <div class="job">
-            <h3>InfoSchool, unidade de treinamentos (Bacaxá) <span>2018 - 2020</span></h3>
-            <p class="funcao">Instrutor de Cursos Livres e Profissionalizantes</p>
-            <p>Ensino de pacote Office, Photoshop, CorelDraw, assistente administrativo, entre outros (37 cursos).</p>
-        </div>
+        <main class="principal">
+            <section>
+                <h2><i class="fas fa-user"></i> Sobre mim</h2>
+                <p>Trabalho com TI desde 2011, passando por provedor de internet, help desk, suporte N2, automação residencial e CFTV. Meu forte é rede: configuro e mantenho ambientes com Mikrotik, Unifi e Cisco, cuido de usuários no Active Directory e acompanho tudo com Zabbix e Grafana. Também administro servidores virtualizados. Sou autodidata e gosto de resolver o problema junto com o usuário.</p>
+                <p>Procuro uma vaga onde eu possa usar essa experiência em redes e infraestrutura, com foco em implantação, manutenção e segurança.</p>
+            </section>
 
-        <div class="job">
-            <h3>Equipe Power Night Segurança Eletrônica <span>2017</span></h3>
-            <p class="funcao">Técnico Instalador de Alarmes e CFTV</p>
-            <p>Instalação e programação de centrais de alarme e DVRs, configuração de acesso remoto.</p>
-        </div>
+            <section>
+                <h2><i class="fas fa-briefcase"></i> Experiência</h2>
 
-        <div class="job">
-            <h3>Bolsoni &amp; Fonseca Casa Inteligente <span>2014 - 2016</span></h3>
-            <p class="funcao">Administrador de Rede e Programador de Automação</p>
-            <p>Administração de rede, programação de automação, projetos de cabeamento, configuração e instalação de equipamentos de automação, CFTV e som ambiente.</p>
-        </div>
+                <div class="job">
+                    <div class="job-topo"><h3>WP+ Working Plus</h3><span class="ano">2023 - 2026</span></div>
+                    <p class="funcao">Suporte Técnico N2</p>
+                    <ul>
+                        <li>Diagnóstico e reparo de dispositivos</li>
+                        <li>Instalação e configuração de sistemas operacionais e aplicativos</li>
+                        <li>Suporte para melhorias de sistemas e infraestrutura</li>
+                        <li>Gerenciamento de redes e servidores</li>
+                    </ul>
+                </div>
 
-        <div class="job">
-            <h3>OK Virtual Provedor de Internet <span>2012 - 2014</span></h3>
-            <p class="funcao">Suporte Técnico / Monitoramento</p>
-            <p>Monitoramento de rede, atendimento ao cliente, assistência técnica remota.</p>
-        </div>
+                <div class="job">
+                    <div class="job-topo"><h3>Planeta Info, unidade Bacaxá</h3><span class="ano">2022 - 2024</span></div>
+                    <p class="funcao">Técnico em Informática</p>
+                    <p>Diagnóstico e reparo de hardware e software em computadores e notebooks.</p>
+                </div>
 
-        <div class="job">
-            <h3>Administração e Participações de Imóveis Coiateli <span>2011 - atual</span></h3>
-            <p class="funcao">Técnico de Rede e Informática (PJ)</p>
-            <p>Administração da rede e manutenção de computadores.</p>
-        </div>
-    </section>
+                <div class="job">
+                    <div class="job-topo"><h3>Allied Tecnologia S.A (Wooza)</h3><span class="ano">2020 - 2022</span></div>
+                    <p class="funcao">Operador de Infraestrutura (Help Desk)</p>
+                    <ul>
+                        <li>Resolução de solicitações de TI</li>
+                        <li>Administração de permissões de acesso (Active Directory)</li>
+                        <li>Gerenciamento de e-mail (Office 365)</li>
+                        <li>Instalação de sistemas operacionais</li>
+                    </ul>
+                </div>
 
-    <section>
-        <h2>Conhecimentos técnicos</h2>
-        <ul>
-            <li><b>Redes:</b> DHCP, DNS, TCP/IP, LAN e WAN, VLAN, switches Cisco, Unifi e Mikrotik, access points, UniFi e UDM Pro.</li>
-            <li><b>Segurança:</b> políticas de segurança em rede cabeada e Wi-Fi, firewall, contingência de links Mikrotik e Unifi.</li>
-            <li><b>Servidores:</b> Active Directory, replicação de dados, backup, virtualização com Hyper-V e Proxmox, AWS, Azure e Google Cloud.</li>
-            <li><b>Monitoramento:</b> GLPI, The Dude, Zabbix e Grafana.</li>
-            <li><b>Automação e CFTV:</b> automação residencial, câmeras e DVRs, centrais de alarme.</li>
-        </ul>
-    </section>
+                <div class="job">
+                    <div class="job-topo"><h3>InfoSchool, unidade de treinamentos (Bacaxá)</h3><span class="ano">2018 - 2020</span></div>
+                    <p class="funcao">Instrutor de Cursos Livres e Profissionalizantes</p>
+                    <p>Ensino de pacote Office, Photoshop, CorelDraw, assistente administrativo, entre outros (37 cursos).</p>
+                </div>
 
-    <section>
-        <h2>Formação</h2>
-        <ul>
-            <li>Sistemas de Informação, Estácio (cursando)</li>
-        </ul>
-    </section>
+                <div class="job">
+                    <div class="job-topo"><h3>Equipe Power Night Segurança Eletrônica</h3><span class="ano">2017</span></div>
+                    <p class="funcao">Técnico Instalador de Alarmes e CFTV</p>
+                    <p>Instalação e programação de centrais de alarme e DVRs, configuração de acesso remoto.</p>
+                </div>
 
-    <section>
-        <h2>Cursos</h2>
-        <ul>
-            <li>Automação Residencial Control 4, Disac (SP)</li>
-            <li>Automação Residencial Fibaro, módulo básico e avançado, Mundo (SP)</li>
-            <li>Montagem e Manutenção de Computadores e Redes, Tecnoponta (SP)</li>
-            <li>Data Cabling System e Fluke Networks, Furukawa (RJ)</li>
-            <li>Fibra Óptica Completo + Enlaces, EAD CCNA</li>
-            <li>Inglês intermediário, CCAA</li>
-            <li>Fechaduras Biométricas, Automatiza</li>
-            <li>CFTV com Acesso Remoto, Automatiza</li>
-        </ul>
-    </section>
+                <div class="job">
+                    <div class="job-topo"><h3>Bolsoni &amp; Fonseca Casa Inteligente</h3><span class="ano">2014 - 2016</span></div>
+                    <p class="funcao">Administrador de Rede e Programador de Automação</p>
+                    <p>Administração de rede, programação de automação, projetos de cabeamento, configuração e instalação de equipamentos de automação, CFTV e som ambiente.</p>
+                </div>
 
-    <section>
-        <h2>Outras informações</h2>
-        <ul>
-            <li>Facilidade de comunicação com o público externo</li>
-            <li>Pontual, cumpro minhas tarefas e obrigações</li>
-            <li>Dedicação e espírito de equipe</li>
-            <li>Autodidata, me adapto rápido ao trabalho</li>
-            <li>Conhecimento em conformidade com a LGPD</li>
-        </ul>
-    </section>
+                <div class="job">
+                    <div class="job-topo"><h3>OK Virtual Provedor de Internet</h3><span class="ano">2012 - 2014</span></div>
+                    <p class="funcao">Suporte Técnico / Monitoramento</p>
+                    <p>Monitoramento de rede, atendimento ao cliente, assistência técnica remota.</p>
+                </div>
 
-</main>
+                <div class="job">
+                    <div class="job-topo"><h3>Administração e Participações de Imóveis Coiateli</h3><span class="ano">2011 - atual</span></div>
+                    <p class="funcao">Técnico de Rede e Informática (PJ)</p>
+                    <p>Administração da rede e manutenção de computadores.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-info-circle"></i> Outras informações</h2>
+                <ul class="lista">
+                    <li>Facilidade de comunicação com o público externo</li>
+                    <li>Pontual, cumpro minhas tarefas e obrigações</li>
+                    <li>Dedicação e espírito de equipe</li>
+                    <li>Autodidata, me adapto rápido ao trabalho</li>
+                    <li>Conhecimento em conformidade com a LGPD</li>
+                </ul>
+            </section>
+        </main>
+
+    </div>
+</div>
 </body>
 </html>

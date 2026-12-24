@@ -1,71 +1,125 @@
-* { box-sizing: border-box; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root { --verde: #25d366; --texto: #e9edf2; --suave: #aab4c0; --linha: rgba(255,255,255,.12); }
 
 body {
-    margin: 0;
-    background: #f4f4f2;
-    color: #222;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 17px;
-    line-height: 1.55;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: var(--texto);
+    line-height: 1.6;
+    background: #0d1117 url('background.jpg') center / cover fixed;
+    padding: 32px 16px;
 }
 
-main {
-    max-width: 760px;
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.cv {
+    max-width: 960px;
     margin: 0 auto;
-    padding: 40px 24px 60px;
-    background: #fff;
-    min-height: 100vh;
+    background: rgba(8, 11, 16, .88);
+    border: 1px solid var(--linha);
+    border-radius: 14px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.6);
+    overflow: hidden;
 }
 
-a { color: #1a4f8a; }
-
-header {
+/* Topo */
+.topo {
     display: flex;
-    gap: 24px;
     align-items: center;
-    padding-bottom: 24px;
-    border-bottom: 2px solid #222;
+    gap: 28px;
+    padding: 32px 36px;
+    border-bottom: 3px solid var(--verde);
 }
-
 .foto {
-    width: 130px;
-    height: 130px;
+    width: 140px; height: 140px;
+    border-radius: 50%;
     object-fit: cover;
-    border-radius: 4px;
+    border: 3px solid var(--verde);
+    flex-shrink: 0;
 }
+.topo h1 { font-size: 2.3rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; line-height: 1.15; }
+.topo .cargo { font-size: 1.15rem; color: var(--suave); margin: 4px 0 16px; }
 
-h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
-.cargo { margin: 2px 0 10px; font-size: 1.1rem; color: #444; }
-.contato, .links { margin: 0 0 8px; font-size: .95rem; }
+.botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: .92rem;
+    transition: transform .2s, filter .2s;
+}
+.btn:hover { transform: translateY(-2px); filter: brightness(1.12); }
+.btn.zap { background: var(--verde); color: #06260f; font-weight: 700; }
+.btn.in  { background: #0077b5; color: #fff; }
+.btn.pdf { background: #c62828; color: #fff; }
 
-section { margin-top: 28px; }
+/* Corpo em duas colunas */
+.corpo { display: grid; grid-template-columns: 300px 1fr; }
+.lado { padding: 28px 28px 32px 36px; border-right: 1px solid var(--linha); background: rgba(255,255,255,.03); }
+.principal { padding: 28px 36px 36px 32px; }
 
 h2 {
     font-size: 1rem;
     text-transform: uppercase;
-    letter-spacing: .06em;
-    border-bottom: 1px solid #ccc;
-    padding-bottom: 4px;
-    margin: 0 0 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--linha);
+    display: flex; align-items: center; gap: 10px;
 }
+h2 i { color: var(--verde); }
+section { margin-bottom: 30px; }
+section:last-child { margin-bottom: 0; }
 
-p { margin: 0 0 10px; }
-ul { margin: 0; padding-left: 20px; }
-li { margin-bottom: 4px; }
+/* Lateral */
+.contato li { margin-bottom: 10px; font-size: .92rem; color: var(--suave); display: flex; gap: 10px; }
+.contato i { color: var(--verde); width: 16px; margin-top: 4px; text-align: center; }
+.contato a:hover { color: #fff; }
 
-.job { margin-bottom: 18px; }
-.job h3 { margin: 0; font-size: 1.05rem; display: flex; justify-content: space-between; gap: 12px; }
-.job h3 span { font-weight: normal; color: #555; white-space: nowrap; }
-.funcao { font-style: italic; margin-bottom: 4px; }
+.lista li { position: relative; padding-left: 16px; margin-bottom: 8px; font-size: .9rem; color: #cfd6df; }
+.lista li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; background: var(--verde); border-radius: 50%; }
 
-@media (max-width: 600px) {
-    header { flex-direction: column; align-items: flex-start; }
-    .job h3 { flex-direction: column; gap: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: .82rem; padding: 3px 11px; border: 1px solid var(--linha); border-radius: 4px; background: rgba(255,255,255,.06); }
+.grupo { margin-bottom: 14px; }
+.grupo h3 { font-size: .78rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--suave); margin-bottom: 6px; }
+
+/* Principal */
+.principal p { color: #d3dae3; margin-bottom: 10px; }
+
+.job { background: rgba(255,255,255,.05); border-left: 3px solid var(--verde); border-radius: 0 8px 8px 0; padding: 14px 18px; margin-bottom: 14px; }
+.job { transition: transform .25s, background .25s, box-shadow .25s; }
+.job:hover { transform: translateX(4px); background: rgba(255,255,255,.09); box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.tags span { transition: border-color .2s, background .2s; }
+.tags span:hover { border-color: var(--verde); background: rgba(37,211,102,.12); }
+.foto { transition: transform .3s, box-shadow .3s; }
+.foto:hover { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(37,211,102,.18); }
+@keyframes entrar { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.cv { animation: entrar .6s ease both; }
+@media (prefers-reduced-motion: reduce) { .cv { animation: none; } .job, .foto { transition: none; } }
+.job-topo { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.job h3 { font-size: 1.05rem; font-weight: 700; }
+.job .ano { font-size: .85rem; color: var(--verde); font-weight: 500; white-space: nowrap; }
+.job .funcao { color: var(--suave); font-size: .92rem; margin-bottom: 6px; }
+.job p, .job li { font-size: .92rem; color: #d3dae3; margin-bottom: 3px; }
+.job ul { margin-top: 4px; }
+.job li { position: relative; padding-left: 16px; }
+.job li::before { content: "\2022"; color: var(--verde); position: absolute; left: 2px; }
+
+@media (max-width: 780px) {
+    .corpo { grid-template-columns: 1fr; }
+    .lado { border-right: 0; border-bottom: 1px solid var(--linha); padding: 24px; }
+    .principal { padding: 24px; }
+    .topo { flex-direction: column; text-align: center; padding: 28px 20px; }
+    .topo h1 { font-size: 1.8rem; }
+    .botoes { justify-content: center; }
+    .contato li { justify-content: flex-start; }
 }
 
 @media print {
-    body { background: #fff; font-size: 12pt; }
-    main { padding: 0; }
-    .links { display: none; }
-    .job { break-inside: avoid; }
+    body { background: #fff; padding: 0; color: #000; }
+    .cv { background: #fff; box-shadow: none; border: 0; }
+    * { color: #000 !important; }
+    .botoes { display: none; }
 }
